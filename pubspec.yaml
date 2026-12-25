@@ -4,22 +4,25 @@ version: 1.0.0
 publish_to: none
 
 environment:
-  sdk: ^3.0.0
+  sdk: ^3.13.0
 
 dependencies:
-  static_shock:
-    git:
-      url: https://github.com/Flutter-Bounty-Hunters/static_shock.git
-      path: packages/static_shock
-
-  dart_rss: ^3.0.3
-
-#dependency_overrides:
-#  dart_rss:
-#    git:
-#      url: https://github.com/Flutter-Bounty-Hunters/dart-rss.git
-#      ref: 46_serialize-to-xml
+  file: ^7.0.1
+  intl: ^0.20.2
+  jaspr: ^0.24.0-beta.3
+  jaspr_content: ^0.6.0-beta.2
+  jaspr_router: ^0.10.0-beta.3
+  path: ^1.9.1
+  watcher: ^1.1.0
+  yaml: ^3.1.2
 
 dev_dependencies:
-  lints: ^2.0.0
-  test: ^1.21.0
+  build_runner: ^2.15.1
+  build_web_compilers: ^4.8.12
+  jaspr_builder: ^0.24.0-beta.3
+  jaspr_test: ^0.24.0-beta.3
+  lints: ^6.0.0
+  test: ^1.25.0
+
+jaspr:
+  mode: static
